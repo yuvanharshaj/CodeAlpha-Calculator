@@ -1,0 +1,4 @@
+calculator.exe
+*.exe
+*.o
+.vscode/
